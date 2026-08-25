@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aminullah112-oss.github.io/heart-and-soul-hair-studio-landing/sitemap.xml
